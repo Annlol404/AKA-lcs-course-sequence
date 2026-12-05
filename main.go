@@ -14,7 +14,7 @@
 // Unit test ada di file terpisah, lcs_test.go, karena Go hanya menjalankan
 // test dari file yang namanya berakhiran _test.go.
 // ============================================================================
-
+// haloooooo
 package main // nama paket wajib "main" agar Go tahu ini program yang bisa dijalankan
 
 import (
