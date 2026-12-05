@@ -17,6 +17,7 @@
 // test dari file yang namanya berakhiran _test.go.
 // ============================================================================
 // haloooooo
+//hii
 package main // nama paket wajib "main" agar Go tahu ini program yang bisa dijalankan
 
 import (
