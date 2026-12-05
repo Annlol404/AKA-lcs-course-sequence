@@ -19,6 +19,7 @@
 // haloooooo
 //hii
 
+// tes lagi
 // hhahahahahahaha
 package main // nama paket wajib "main" agar Go tahu ini program yang bisa dijalankan
 
