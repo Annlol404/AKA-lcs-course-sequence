@@ -5,12 +5,14 @@
 // lalu menjalankannya.
 //
 // Isi file ini dibagi menjadi 6 bagian (cari tulisan "BAGIAN" untuk melompat):
-//   BAGIAN 1 -> menyalakan server: baca CSV, daftarkan alamat API, buka port
-//   BAGIAN 2 -> membaca CSV & menghitung statistik mahasiswa
-//   BAGIAN 3 -> katalog 49 matkul & aturan membentuk riwayat kuliah
-//   BAGIAN 4 -> algoritma LCS iteratif dan rekursif (inti tugas)
-//   BAGIAN 5 -> mengukur running time & menyiapkan skenario uji
-//   BAGIAN 6 -> menerima permintaan dari browser & mengirim jawaban JSON
+//
+//	BAGIAN 1 -> menyalakan server: baca CSV, daftarkan alamat API, buka port
+//	BAGIAN 2 -> membaca CSV & menghitung statistik mahasiswa
+//	BAGIAN 3 -> katalog 49 matkul & aturan membentuk riwayat kuliah
+//	BAGIAN 4 -> algoritma LCS iteratif dan rekursif (inti tugas)
+//	BAGIAN 5 -> mengukur running time & menyiapkan skenario uji
+//	BAGIAN 6 -> menerima permintaan dari browser & mengirim jawaban JSON
+//
 // Unit test ada di file terpisah, lcs_test.go, karena Go hanya menjalankan
 // test dari file yang namanya berakhiran _test.go.
 // ============================================================================
