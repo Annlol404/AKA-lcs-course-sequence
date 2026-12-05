@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bandingkan | LCS Matkul</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="jendela">
+  <header id="atas"></header>
+
+  <main>
+    <div class="kepala">
+      <div>
+        <h1>Bandingkan dua mahasiswa</h1>
+        <p>Riwayat tiap mahasiswa dibentuk dari nilainya di CSV, lalu dibandingkan dengan LCS.</p>
+      </div>
+      <div class="aksi">
+        <button class="tombol putih" type="button" id="acak"><span data-ikon="acak"></span>Pasangan acak</button>
+      </div>
+    </div>
+
+    <form class="kartu" id="form" novalidate>
+      <div class="form-banding">
+        <div class="isian">
+          <label for="a">Mahasiswa A</label>
+          <div class="dengan-avatar"><span class="avatar a" aria-hidden="true">A</span><input id="a" type="number" min="1" max="1000" value="1" inputmode="numeric" aria-describedby="ringkas-a"></div>
+          <p class="petunjuk" id="ringkas-a">ID 1 sampai 1.000</p>
+        </div>
+        <div class="isian">
+          <label for="b">Mahasiswa B</label>
+          <div class="dengan-avatar"><span class="avatar b" aria-hidden="true">B</span><input id="b" type="number" min="1" max="1000" value="3" inputmode="numeric" aria-describedby="ringkas-b"></div>
+          <p class="petunjuk" id="ringkas-b">ID 1 sampai 1.000</p>
+        </div>
+        <div class="isian">
+          <label for="n">Panjang riwayat A (n)</label>
+          <input id="n" type="number" min="1" max="10000" value="48" inputmode="numeric" aria-describedby="petunjuk-n">
+          <p class="petunjuk" id="petunjuk-n">8 semester × 6 matkul</p>
+        </div>
+        <div class="isian">
+          <label for="m">Panjang riwayat B (m)</label>
+          <input id="m" type="number" min="1" max="10000" value="48" inputmode="numeric" aria-describedby="petunjuk-m">
+          <p class="petunjuk" id="petunjuk-m">Paling banyak 10.000</p>
+        </div>
+        <fieldset class="isian">
+          <legend>Algoritma</legend>
+          <div class="segmen">
+            <label><input type="radio" name="algoritma" value="iteratif" checked><span>Iteratif</span></label>
+            <label><input type="radio" name="algoritma" value="rekursif"><span>Rekursif</span></label>
+          </div>
+        </fieldset>
+        <button class="tombol gelap tombol-kirim" type="submit" id="hitung"><span data-ikon="main"></span>Hitung LCS</button>
+      </div>
+      <div id="pesan" aria-live="polite"></div>
+    </form>
+
+    <div id="hasil"></div>
+  </main>
+
+  <footer id="kaki"></footer>
+</div>
+<script src="assets/app.js"></script>
+<script src="assets/tabel-dp.js"></script>
+<script src="assets/bandingkan.js"></script>
+</body>
+</html>
